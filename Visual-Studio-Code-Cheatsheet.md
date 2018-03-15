@@ -1,2 +1,5 @@
-Welcome to the surviving-vscode wiki!
+##### Table of Contents  
+[Edit](#edit)  
+
+<a name="edit"/>
 ## Edit
